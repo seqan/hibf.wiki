@@ -10,6 +10,8 @@ Ctor or a factory?
 + Factory: FPGA implementation could be done in a new factory
 - Factory: More unintuitive to use
 
+In general, the build process of the HIBF is very complex and thus using a factory might be justified.
+
 ### HIBF API
 
 See https://gist.github.com/smehringer/37719a556fb4872ea3087dc73c6a1778 
