@@ -36,7 +36,7 @@ How it would look for the user:
 
 ```cmake
 find_package(hibf_lib)
-target_linklibrary(FOO, hibf::hibf)
+target_link_libraries (FOO hibf::hibf)
 ```
 
 This is the same for header-only or Library because the user does not have to link on his/her own
